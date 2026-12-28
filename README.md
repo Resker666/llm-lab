@@ -27,6 +27,7 @@ The goal is to document things that I have actually:
 - GGUF and quantization
 - Inference performance and hardware
 - AI Agents
+- Prompt engineering and roleplay experiments
 - MCP (Model Context Protocol)
 - RAG
 - AI development tools
@@ -40,6 +41,7 @@ llm-lab/
 ├── local-deployment/   # Local model deployment and runtime setup
 ├── models/             # Notes and experiments for specific model families
 ├── inference/          # Quantization, performance, hardware and benchmarks
+├── prompts/            # Reusable prompts and prompt experiments
 ├── agents/             # Agent experiments and workflows
 ├── mcp/                # Model Context Protocol notes and experiments
 ├── rag/                # Retrieval-Augmented Generation
@@ -54,6 +56,7 @@ The repository will grow gradually. Directories are added when there is real con
 - [Local deployment](./local-deployment/README.md)
   - [Qwen + Ollama on Windows](./local-deployment/qwen-ollama-windows.md)
 - [Qwen notes](./models/qwen.md)
+- [Prompt library](./prompts/README.md)
 - [AI tools](./tools/README.md)
 - [Troubleshooting](./troubleshooting/README.md)
 
